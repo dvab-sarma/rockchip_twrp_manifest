@@ -32,3 +32,7 @@ mkimage -A arm -T ramdisk -C none -n uRamdisk -d ramdisk-recovery.img uRecovery
 ```
 And copy the generated uRecovery into the boot partition of the device.
 
+
+Credits - 
+This project has been ported onto Rockchip devices, from the twrp-raspberry project. A Huge thanks for twrp-raspberry team.
+
